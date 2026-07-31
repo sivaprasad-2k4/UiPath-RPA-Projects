@@ -1,0 +1,13 @@
+﻿{
+  "Name": "₹ 9,786",
+  "Type": "Element",
+  "Id": "_7MwRZ5i8E2E17Hdl6Bc7w",
+  "Reference": "qvBM7NKIN0ScRDW5TgkNGg/_7MwRZ5i8E2E17Hdl6Bc7w",
+  "ParentRef": "qvBM7NKIN0ScRDW5TgkNGg/_wX5-bKo70GDg1TSrvwu8A",
+  "Created": "2026-07-03T17:19:01.0893378Z",
+  "Updated": "2026-07-03T17:19:01.0893378Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

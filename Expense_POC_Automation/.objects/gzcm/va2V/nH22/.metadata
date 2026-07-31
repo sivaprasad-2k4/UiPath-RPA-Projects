@@ -1,0 +1,13 @@
+﻿{
+  "Name": "ExpenseIt Standalone",
+  "Type": "Screen",
+  "Id": "nH22DhjNbU-7GTGT8v8Q5Q",
+  "Reference": "xrsvdSFFu0eUfMlffyBS8w/nH22DhjNbU-7GTGT8v8Q5Q",
+  "ParentRef": "xrsvdSFFu0eUfMlffyBS8w/va2VPNk2KESCmnOruFmdwg",
+  "Created": "2026-07-09T18:31:28.7285701Z",
+  "Updated": "2026-07-09T18:31:28.7285701Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

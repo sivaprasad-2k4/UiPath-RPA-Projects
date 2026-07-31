@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Stock Screener and fundamental analysis tool for Indian stocks - Screener",
+  "Type": "App",
+  "Id": "9fYvHSuWIUOFLACJ_kK0bg",
+  "Reference": "qvBM7NKIN0ScRDW5TgkNGg/9fYvHSuWIUOFLACJ_kK0bg",
+  "Created": "2026-07-03T16:04:19.4907949Z",
+  "Updated": "2026-07-03T16:04:19.4907949Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

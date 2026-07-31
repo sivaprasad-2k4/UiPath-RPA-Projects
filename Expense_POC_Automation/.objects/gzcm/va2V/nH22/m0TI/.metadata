@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Expense Type",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "m0TIcbdDIEqZw_op7H1Q0A",
+  "Reference": "xrsvdSFFu0eUfMlffyBS8w/m0TIcbdDIEqZw_op7H1Q0A",
+  "ParentRef": "xrsvdSFFu0eUfMlffyBS8w/nH22DhjNbU-7GTGT8v8Q5Q",
+  "Created": "2026-07-10T04:58:45.5369205Z",
+  "Updated": "2026-07-10T04:58:45.5369205Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

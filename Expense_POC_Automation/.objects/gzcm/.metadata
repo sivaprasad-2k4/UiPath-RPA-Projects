@@ -1,0 +1,12 @@
+﻿{
+  "Name": "ExpenseIt Standalone",
+  "Type": "App",
+  "Id": "gzcmNQYRw0-32orK80RXsQ",
+  "Reference": "xrsvdSFFu0eUfMlffyBS8w/gzcmNQYRw0-32orK80RXsQ",
+  "Created": "2026-07-09T18:31:28.4523831Z",
+  "Updated": "2026-07-09T18:31:28.4523831Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

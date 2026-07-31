@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hrFHBHDA0kKAVI7GdoiLfg" Reference="qvBM7NKIN0ScRDW5TgkNGg/1Ho9JzaBvEWNN5SoCkmT5A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="screener.in/company/BAJAJ-AUTO/consolidated" DesignTimeRectangle="356, 453, 122, 29" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='top-ratios' tag='SPAN' idx='2' /&gt;" Guid="61706420-9687-4be2-aeb2-51f02b68110c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ee77f076d1d4ceb0c8a7863ae00d6ef2.jpg" xmlns="">05mIim2OGKEKh2ebLMfhJXg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

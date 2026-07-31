@@ -1,0 +1,472 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="AnchorBasePractice" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="AnchorBasePractice_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:p="http://schemas.uipath.com/workflow/activities/cv" xmlns:p1="http://schemas.uipath.com/workflow/activities/ocr" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uc="clr-namespace:UiPath.CV;assembly=UiPath.CV" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.CV</x:String>
+      <x:String>UiPath.CV.Activities</x:String>
+      <x:String>UiPath.CV.Activities.Interfaces</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.PDF.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.CV</AssemblyReference>
+      <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="AnchorBasePractice" sap:VirtualizedContainerService.HintSize="962,1208" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap:VirtualizedContainerService.HintSize="502.4,1184.8" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome RPAChecksAndBalance.pdf" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="468.8,1101.6" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="47b3a433-1c8d-441f-b550-fad6103dbffb" Version="V2">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="467.2,907.2" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:WaitUiElementAppear FoundElement="{x:Null}" WaitActive="{x:Null}" WaitVisible="{x:Null}" DisplayName="Find Element 'IFRAME'" sap:VirtualizedContainerService.HintSize="433.6,139.2" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_4">
+                <ui:WaitUiElementAppear.Target>
+                  <ui:Target Element="{x:Null}" Id="195fa60f-af05-4a8f-a4fd-605ccdc9e066" InformativeScreenshot="a0279682d3e0214df8a6a8640390ceee" Selector="&lt;webctrl tag='BODY' /&gt;&lt;webctrl shadowhostid='' tag='IFRAME' /&gt;">
+                    <ui:Target.ClippingRegion>
+                      <ui:Region Rectangle="412, 275, 65, 24" />
+                    </ui:Target.ClippingRegion>
+                    <ui:Target.TimeoutMS>
+                      <InArgument x:TypeArguments="x:Int32" />
+                    </ui:Target.TimeoutMS>
+                    <ui:Target.WaitForReady>
+                      <InArgument x:TypeArguments="ui:WaitForReady" />
+                    </ui:Target.WaitForReady>
+                  </ui:Target>
+                </ui:WaitUiElementAppear.Target>
+              </ui:WaitUiElementAppear>
+              <p:CVScope ContinueOnError="{x:Null}" DelayBefore="{x:Null}" ScopeId="{x:Null}" ScrollOffset="{x:Null}" Server="{x:Null}" CvMethod="ElementDetection, OCR" DesignTimeCacheId="e202d265-5c5c-4e0f-b609-b32f5cd1d501" DisplayName="CV Screen Scope 'IFRAME'" sap:VirtualizedContainerService.HintSize="433.6,708" sap2010:WorkflowViewState.IdRef="CVScope_1" SendOnPremData="False" Version="V6">
+                <p:CVScope.Body>
+                  <ActivityAction x:TypeArguments="x:Object">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="x:Object" Name="CVSessionData" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="Do" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                      <Sequence.Variables>
+                        <Variable x:TypeArguments="x:String" Name="generalText" />
+                      </Sequence.Variables>
+                      <p:CvGetTextWithDescriptor DelayScreenshotAfterScroll="{x:Null}" ScrollOffset="{x:Null}" Descriptor="[&quot;Target: Text 'General' (416,281,57,14) Offset: (23,21,423,59)&quot;]" DesignTimeCacheId="e202d265-5c5c-4e0f-b609-b32f5cd1d501" DesignTimeScaleFactor="1.25" DisplayName="CV Get Text - Text" sap:VirtualizedContainerService.HintSize="400,253.6" sap2010:WorkflowViewState.IdRef="CvGetTextWithDescriptor_2" InformativeScreenshot="003638fde8e525a8aa3b1dcffa4e5b51" NumberOfScrolls="2" RefreshBefore="True" Result="[generalText]" ScrollDirection="None" Version="V6">
+                        <p:CvGetTextWithDescriptor.DesignTimeDescriptor>
+                          <uc:CvDescriptor Id="ed0ddd86-b169-46a1-82d3-6cf0793b3d58" TargetOffset="23, 21, 423, 59">
+                            <uc:CvDescriptor.Target>
+                              <uc:CvElementDescriptor CellExtraInfo="{x:Null}" DesignTimeArea="416, 281, 57, 14" ElementType="Text" Text="General" />
+                            </uc:CvDescriptor.Target>
+                          </uc:CvDescriptor>
+                        </p:CvGetTextWithDescriptor.DesignTimeDescriptor>
+                      </p:CvGetTextWithDescriptor>
+                      <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="400,113.6" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[generalText]" />
+                    </Sequence>
+                  </ActivityAction>
+                </p:CVScope.Body>
+                <p:CVScope.DesignTimeCacheContainer>
+                  <uc:CvCacheContainer>
+                    <uc:CvCacheContainer.Caches>
+                      <scg:List x:TypeArguments="uc:CVCache" Capacity="1">
+                        <uc:CVCache DataSent="False" DisplayName="Screen CV Get Text - 'General' (Main)" Id="e202d265-5c5c-4e0f-b609-b32f5cd1d501" InformativeScreenshot="3c9df9a5473f5c041c4f9bad1b71a740" LogicalPosition="0, 178" OcrText="RPAChecksAndBalance.pdf 1 / 2 - 100% + RPA Checks &amp; Balances There are many actions that can be done by the BOT, each of them should follow checks to make sure we are aligned with the requirement. General 1) Do not take assumptions, always ask for clarification. 2) Do not commit to date before getting full requirements. Start Application 1. Check if any instance of the application is present. If present, then close the instance. 2. Check if the page has been loaded successfully. 3. Check if the correct application has been started. 4. Make the window process in the main scope. Page Navigation 1. On each page navigation, 2. we should check if the page is correct. This can be verified by checking a few elements in the page. 3. On each page navigation, we should check if the RequestID is correct. The RequestID should be maintained in the variable and each page should be checked to see if the RequestID matches. RequestID is the primary value for the request (e.g.: Account Number, Email ID, Name etc.) Button Click 1. We should check if the correct button is clicked. This can be done by verifying what should happen after the click." Position="0, 178" ScaleFactor="1.25" ScreenshotGuid="ded4e6f8-5017-467c-a235-da67668f95e9" ServerVersion="24.10">
+                          <uc:CVCache.CvAnchorRelations>
+                            <scg:List x:TypeArguments="uc:AnchorRelationInfo" Capacity="4">
+                              <uc:AnchorRelationInfo IsTargetText="False" Target="13">
+                                <uc:AnchorRelationInfo.Anchors>
+                                  <x:Array Type="x:Int32">
+                                    <x:Int32>5</x:Int32>
+                                  </x:Array>
+                                </uc:AnchorRelationInfo.Anchors>
+                              </uc:AnchorRelationInfo>
+                              <uc:AnchorRelationInfo IsTargetText="False" Target="15">
+                                <uc:AnchorRelationInfo.Anchors>
+                                  <x:Array Type="x:Int32">
+                                    <x:Int32>1</x:Int32>
+                                  </x:Array>
+                                </uc:AnchorRelationInfo.Anchors>
+                              </uc:AnchorRelationInfo>
+                            </scg:List>
+                          </uc:CVCache.CvAnchorRelations>
+                          <uc:CVCache.CvUiElements>
+                            <scg:List x:TypeArguments="uc:CvElementInfo" Capacity="32">
+                              <uc:CvElementInfo Category="Icon" Description="Icon" Region="812, 17, 23, 21" />
+                              <uc:CvElementInfo Category="Icon" Description="Icon" Region="782, 16, 19, 22" />
+                              <uc:CvElementInfo Category="Icon" Description="Icon" Region="1384, 17, 23, 22" />
+                              <uc:CvElementInfo Category="Icon" Description="Icon" Region="1422, 17, 19, 20" />
+                              <uc:CvElementInfo Category="Icon" Description="burger icon" Region="20, 19, 23, 19" />
+                              <uc:CvElementInfo Category="Icon" Description="Icon" Region="942, 20, 19, 17" />
+                              <uc:CvElementInfo Category="Icon" Description="printer icon" Region="1456, 17, 23, 21" />
+                              <uc:CvElementInfo Category="Icon" Description="Icon" Region="910, 20, 19, 18" />
+                              <uc:CvElementInfo Category="Icon" Description="Icon" Region="1496, 17, 16, 21" />
+                              <uc:CvElementInfo Category="Icon" Description="Icon" Region="733, 19, 19, 18" />
+                              <uc:CvElementInfo Category="Icon" Description="Icon" Region="864, 18, 21, 20" />
+                              <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="1519, 55, 16, 19" />
+                              <uc:CvElementInfo Category="ArrowButton" Description="ArrowButton" Region="1518, 657, 17, 15" />
+                              <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="677, 16, 48, 23" />
+                              <uc:CvElementInfo Category="MinimizeButton" Description="MinimizeButton" Region="648, 18, 21, 17" />
+                              <uc:CvElementInfo Category="InputBox" Description="Inputbox" Region="564, 15, 27, 24" />
+                              <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="564, 15, 27, 24" />
+                              <uc:CvElementInfo Description="{x:Null}" Category="Button" Confidence="Runtime" Region="564, 16, 27, 24" />
+                              <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="572, 20, 13, 16" />
+                              <uc:CvElementInfo Description="{x:Null}" Category="Button" Confidence="Runtime" Region="724, 15, 41, 27" />
+                              <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="648, 19, 20, 16" />
+                              <uc:CvElementInfo Description="{x:Null}" Category="Button" Confidence="Runtime" Region="852, 16, 45, 25" />
+                              <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="589, 20, 12, 17" />
+                              <uc:CvElementInfo Description="{x:Null}" Category="Button" Confidence="Runtime" Region="677, 16, 48, 24" />
+                              <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="604, 21, 13, 16" />
+                              <uc:CvElementInfo Description="{x:Null}" Category="InputBox" Confidence="Runtime" Region="892, 9, 522, 41" />
+                              <uc:CvElementInfo Description="{x:Null}" Category="ArrowButton" Confidence="Runtime" Region="648, 19, 20, 17" />
+                              <uc:CvElementInfo Description="{x:Null}" Category="Button" Confidence="Runtime" Region="588, 16, 44, 26" />
+                              <uc:CvElementInfo Description="{x:Null}" Category="Icon" Confidence="Runtime" Region="676, 16, 49, 24" />
+                            </scg:List>
+                          </uc:CVCache.CvUiElements>
+                          <uc:CVCache.OcrTexts>
+                            <scg:List x:TypeArguments="uc:OcrTextInfo" Capacity="202">
+                              <uc:OcrTextInfo Region="60, 20, 172, 17" Text="RPAChecksAndBalance.pdf" />
+                              <uc:OcrTextInfo Region="573, 20, 8, 13" Text="1" />
+                              <uc:OcrTextInfo Region="590, 21, 10, 14" Text="/" />
+                              <uc:OcrTextInfo Region="604, 21, 10, 12" Text="2" />
+                              <uc:OcrTextInfo Region="650, 20, 14, 14" Text="-" />
+                              <uc:OcrTextInfo Region="684, 20, 36, 13" Text="100%" />
+                              <uc:OcrTextInfo Region="736, 20, 13, 14" Text="+" />
+                              <uc:OcrTextInfo Region="465, 164, 62, 28" Text="RPA" />
+                              <uc:OcrTextInfo Region="533, 162, 108, 30" Text="Checks" />
+                              <uc:OcrTextInfo Region="648, 162, 26, 30" Text="&amp;" />
+                              <uc:OcrTextInfo Region="682, 162, 133, 30" Text="Balances" />
+                              <uc:OcrTextInfo Region="416, 201, 36, 13" Text="There" />
+                              <uc:OcrTextInfo Region="454, 204, 21, 10" Text="are" />
+                              <uc:OcrTextInfo Region="478, 204, 36, 12" Text="many" />
+                              <uc:OcrTextInfo Region="516, 201, 45, 13" Text="actions" />
+                              <uc:OcrTextInfo Region="561, 201, 28, 13" Text="that" />
+                              <uc:OcrTextInfo Region="589, 204, 22, 10" Text="can" />
+                              <uc:OcrTextInfo Region="614, 201, 16, 12" Text="be" />
+                              <uc:OcrTextInfo Region="632, 201, 32, 13" Text="done" />
+                              <uc:OcrTextInfo Region="666, 201, 16, 16" Text="by" />
+                              <uc:OcrTextInfo Region="684, 201, 22, 13" Text="the" />
+                              <uc:OcrTextInfo Region="708, 201, 29, 14" Text="BOT," />
+                              <uc:OcrTextInfo Region="738, 201, 30, 13" Text="each" />
+                              <uc:OcrTextInfo Region="770, 201, 14, 12" Text="of" />
+                              <uc:OcrTextInfo Region="786, 201, 32, 13" Text="them" />
+                              <uc:OcrTextInfo Region="820, 201, 42, 13" Text="should" />
+                              <uc:OcrTextInfo Region="864, 201, 40, 13" Text="follow" />
+                              <uc:OcrTextInfo Region="904, 201, 41, 13" Text="checks" />
+                              <uc:OcrTextInfo Region="948, 202, 16, 12" Text="to" />
+                              <uc:OcrTextInfo Region="964, 201, 36, 13" Text="make" />
+                              <uc:OcrTextInfo Region="1000, 204, 28, 10" Text="sure" />
+                              <uc:OcrTextInfo Region="1028, 204, 20, 10" Text="we" />
+                              <uc:OcrTextInfo Region="1049, 204, 22, 10" Text="are" />
+                              <uc:OcrTextInfo Region="416, 220, 45, 16" Text="aligned" />
+                              <uc:OcrTextInfo Region="462, 220, 28, 13" Text="with" />
+                              <uc:OcrTextInfo Region="492, 220, 21, 13" Text="the" />
+                              <uc:OcrTextInfo Region="516, 220, 80, 16" Text="requirement." />
+                              <uc:OcrTextInfo Region="416, 281, 57, 14" Text="General" />
+                              <uc:OcrTextInfo Region="440, 302, 13, 16" Text="1)" />
+                              <uc:OcrTextInfo Region="464, 302, 18, 12" Text="Do" />
+                              <uc:OcrTextInfo Region="484, 304, 22, 12" Text="not" />
+                              <uc:OcrTextInfo Region="508, 302, 28, 13" Text="take" />
+                              <uc:OcrTextInfo Region="537, 302, 80, 16" Text="assumptions," />
+                              <uc:OcrTextInfo Region="618, 302, 42, 16" Text="always" />
+                              <uc:OcrTextInfo Region="662, 302, 21, 12" Text="ask" />
+                              <uc:OcrTextInfo Region="685, 302, 20, 12" Text="for" />
+                              <uc:OcrTextInfo Region="706, 301, 74, 13" Text="clarification." />
+                              <uc:OcrTextInfo Region="440, 321, 14, 16" Text="2)" />
+                              <uc:OcrTextInfo Region="464, 321, 18, 12" Text="Do" />
+                              <uc:OcrTextInfo Region="484, 322, 21, 12" Text="not" />
+                              <uc:OcrTextInfo Region="508, 321, 48, 13" Text="commit" />
+                              <uc:OcrTextInfo Region="556, 322, 14, 12" Text="to" />
+                              <uc:OcrTextInfo Region="572, 321, 28, 13" Text="date" />
+                              <uc:OcrTextInfo Region="602, 321, 41, 13" Text="before" />
+                              <uc:OcrTextInfo Region="645, 321, 44, 16" Text="getting" />
+                              <uc:OcrTextInfo Region="692, 321, 20, 13" Text="full" />
+                              <uc:OcrTextInfo Region="713, 321, 86, 16" Text="requirements." />
+                              <uc:OcrTextInfo Region="416, 384, 36, 14" Text="Start" />
+                              <uc:OcrTextInfo Region="453, 382, 81, 18" Text="Application" />
+                              <uc:OcrTextInfo Region="440, 404, 12, 12" Text="1." />
+                              <uc:OcrTextInfo Region="464, 404, 38, 13" Text="Check" />
+                              <uc:OcrTextInfo Region="502, 404, 10, 13" Text="if" />
+                              <uc:OcrTextInfo Region="513, 406, 24, 12" Text="any" />
+                              <uc:OcrTextInfo Region="538, 404, 52, 12" Text="instance" />
+                              <uc:OcrTextInfo Region="592, 404, 14, 13" Text="of" />
+                              <uc:OcrTextInfo Region="608, 404, 21, 13" Text="the" />
+                              <uc:OcrTextInfo Region="630, 404, 68, 16" Text="application" />
+                              <uc:OcrTextInfo Region="700, 404, 12, 13" Text="is" />
+                              <uc:OcrTextInfo Region="712, 404, 52, 14" Text="present." />
+                              <uc:OcrTextInfo Region="765, 404, 10, 13" Text="If" />
+                              <uc:OcrTextInfo Region="777, 404, 50, 16" Text="present," />
+                              <uc:OcrTextInfo Region="829, 404, 29, 13" Text="then" />
+                              <uc:OcrTextInfo Region="860, 404, 32, 13" Text="close" />
+                              <uc:OcrTextInfo Region="894, 404, 21, 13" Text="the" />
+                              <uc:OcrTextInfo Region="917, 404, 56, 13" Text="instance." />
+                              <uc:OcrTextInfo Region="440, 422, 13, 12" Text="2." />
+                              <uc:OcrTextInfo Region="464, 422, 38, 12" Text="Check" />
+                              <uc:OcrTextInfo Region="502, 421, 12, 13" Text="if" />
+                              <uc:OcrTextInfo Region="513, 422, 22, 12" Text="the" />
+                              <uc:OcrTextInfo Region="537, 424, 30, 13" Text="page" />
+                              <uc:OcrTextInfo Region="569, 422, 22, 12" Text="has" />
+                              <uc:OcrTextInfo Region="593, 421, 32, 13" Text="been" />
+                              <uc:OcrTextInfo Region="626, 422, 42, 12" Text="loaded" />
+                              <uc:OcrTextInfo Region="670, 421, 76, 16" Text="successfully." />
+                              <uc:OcrTextInfo Region="440, 441, 13, 12" Text="3." />
+                              <uc:OcrTextInfo Region="464, 441, 38, 12" Text="Check" />
+                              <uc:OcrTextInfo Region="502, 440, 10, 13" Text="if" />
+                              <uc:OcrTextInfo Region="513, 441, 22, 12" Text="the" />
+                              <uc:OcrTextInfo Region="537, 442, 44, 12" Text="correct" />
+                              <uc:OcrTextInfo Region="584, 441, 68, 16" Text="application" />
+                              <uc:OcrTextInfo Region="652, 441, 22, 12" Text="has" />
+                              <uc:OcrTextInfo Region="676, 441, 32, 12" Text="been" />
+                              <uc:OcrTextInfo Region="709, 441, 48, 12" Text="started." />
+                              <uc:OcrTextInfo Region="440, 461, 13, 12" Text="4." />
+                              <uc:OcrTextInfo Region="464, 460, 34, 12" Text="Make" />
+                              <uc:OcrTextInfo Region="500, 460, 21, 13" Text="the" />
+                              <uc:OcrTextInfo Region="524, 460, 50, 12" Text="window" />
+                              <uc:OcrTextInfo Region="576, 462, 46, 13" Text="process" />
+                              <uc:OcrTextInfo Region="624, 460, 13, 12" Text="in" />
+                              <uc:OcrTextInfo Region="637, 460, 22, 13" Text="the" />
+                              <uc:OcrTextInfo Region="661, 460, 32, 13" Text="main" />
+                              <uc:OcrTextInfo Region="694, 462, 40, 13" Text="scope." />
+                              <uc:OcrTextInfo Region="416, 492, 36, 16" Text="Page" />
+                              <uc:OcrTextInfo Region="454, 492, 76, 17" Text="Navigation" />
+                              <uc:OcrTextInfo Region="440, 513, 12, 12" Text="1." />
+                              <uc:OcrTextInfo Region="464, 512, 20, 13" Text="On" />
+                              <uc:OcrTextInfo Region="484, 512, 30, 13" Text="each" />
+                              <uc:OcrTextInfo Region="516, 514, 30, 13" Text="page" />
+                              <uc:OcrTextInfo Region="548, 512, 68, 16" Text="navigation," />
+                              <uc:OcrTextInfo Region="440, 532, 13, 12" Text="2." />
+                              <uc:OcrTextInfo Region="466, 534, 20, 10" Text="we" />
+                              <uc:OcrTextInfo Region="488, 532, 41, 13" Text="should" />
+                              <uc:OcrTextInfo Region="532, 532, 36, 13" Text="check" />
+                              <uc:OcrTextInfo Region="569, 532, 9, 13" Text="if" />
+                              <uc:OcrTextInfo Region="580, 532, 22, 13" Text="the" />
+                              <uc:OcrTextInfo Region="604, 534, 30, 12" Text="page" />
+                              <uc:OcrTextInfo Region="636, 532, 12, 13" Text="is" />
+                              <uc:OcrTextInfo Region="648, 532, 48, 12" Text="correct." />
+                              <uc:OcrTextInfo Region="697, 532, 26, 13" Text="This" />
+                              <uc:OcrTextInfo Region="724, 534, 24, 10" Text="can" />
+                              <uc:OcrTextInfo Region="749, 532, 16, 13" Text="be" />
+                              <uc:OcrTextInfo Region="768, 532, 46, 12" Text="verified" />
+                              <uc:OcrTextInfo Region="816, 532, 16, 16" Text="by" />
+                              <uc:OcrTextInfo Region="833, 532, 54, 16" Text="checking" />
+                              <uc:OcrTextInfo Region="889, 534, 8, 10" Text="a" />
+                              <uc:OcrTextInfo Region="900, 532, 24, 13" Text="few" />
+                              <uc:OcrTextInfo Region="924, 532, 57, 13" Text="elements" />
+                              <uc:OcrTextInfo Region="984, 532, 12, 13" Text="in" />
+                              <uc:OcrTextInfo Region="997, 532, 22, 13" Text="the" />
+                              <uc:OcrTextInfo Region="1021, 534, 34, 12" Text="page." />
+                              <uc:OcrTextInfo Region="440, 550, 13, 12" Text="3." />
+                              <uc:OcrTextInfo Region="464, 550, 20, 12" Text="On" />
+                              <uc:OcrTextInfo Region="488, 549, 30, 13" Text="each" />
+                              <uc:OcrTextInfo Region="522, 552, 30, 13" Text="page" />
+                              <uc:OcrTextInfo Region="557, 550, 68, 16" Text="navigation," />
+                              <uc:OcrTextInfo Region="629, 552, 20, 10" Text="we" />
+                              <uc:OcrTextInfo Region="653, 549, 42, 13" Text="should" />
+                              <uc:OcrTextInfo Region="700, 549, 37, 13" Text="check" />
+                              <uc:OcrTextInfo Region="740, 549, 10, 13" Text="if" />
+                              <uc:OcrTextInfo Region="754, 550, 22, 12" Text="the" />
+                              <uc:OcrTextInfo Region="781, 550, 62, 14" Text="RequestID" />
+                              <uc:OcrTextInfo Region="848, 550, 12, 12" Text="is" />
+                              <uc:OcrTextInfo Region="864, 552, 48, 12" Text="correct." />
+                              <uc:OcrTextInfo Region="916, 550, 24, 12" Text="The" />
+                              <uc:OcrTextInfo Region="944, 550, 64, 16" Text="RequestID" />
+                              <uc:OcrTextInfo Region="1009, 549, 42, 13" Text="should" />
+                              <uc:OcrTextInfo Region="1056, 550, 16, 12" Text="be" />
+                              <uc:OcrTextInfo Region="464, 568, 69, 13" Text="maintained" />
+                              <uc:OcrTextInfo Region="540, 569, 12, 12" Text="in" />
+                              <uc:OcrTextInfo Region="557, 569, 21, 12" Text="the" />
+                              <uc:OcrTextInfo Region="584, 569, 49, 12" Text="variable" />
+                              <uc:OcrTextInfo Region="640, 569, 24, 12" Text="and" />
+                              <uc:OcrTextInfo Region="669, 569, 29, 13" Text="each" />
+                              <uc:OcrTextInfo Region="704, 572, 30, 13" Text="page" />
+                              <uc:OcrTextInfo Region="738, 569, 42, 12" Text="should" />
+                              <uc:OcrTextInfo Region="785, 569, 17, 12" Text="be" />
+                              <uc:OcrTextInfo Region="806, 569, 52, 12" Text="checked" />
+                              <uc:OcrTextInfo Region="861, 570, 16, 12" Text="to" />
+                              <uc:OcrTextInfo Region="881, 572, 21, 10" Text="see" />
+                              <uc:OcrTextInfo Region="908, 568, 10, 13" Text="if" />
+                              <uc:OcrTextInfo Region="921, 569, 22, 12" Text="the" />
+                              <uc:OcrTextInfo Region="948, 569, 62, 16" Text="RequestID" />
+                              <uc:OcrTextInfo Region="1016, 568, 56, 13" Text="matches." />
+                              <uc:OcrTextInfo Region="464, 588, 62, 16" Text="RequestID" />
+                              <uc:OcrTextInfo Region="528, 588, 12, 13" Text="is" />
+                              <uc:OcrTextInfo Region="540, 588, 22, 13" Text="the" />
+                              <uc:OcrTextInfo Region="564, 588, 48, 16" Text="primary" />
+                              <uc:OcrTextInfo Region="614, 588, 33, 13" Text="value" />
+                              <uc:OcrTextInfo Region="649, 588, 20, 12" Text="for" />
+                              <uc:OcrTextInfo Region="670, 588, 21, 12" Text="the" />
+                              <uc:OcrTextInfo Region="693, 589, 48, 14" Text="request" />
+                              <uc:OcrTextInfo Region="742, 588, 32, 16" Text="(e.g.:" />
+                              <uc:OcrTextInfo Region="776, 588, 52, 13" Text="Account" />
+                              <uc:OcrTextInfo Region="828, 588, 54, 14" Text="Number," />
+                              <uc:OcrTextInfo Region="884, 588, 34, 12" Text="Email" />
+                              <uc:OcrTextInfo Region="920, 588, 17, 14" Text="ID," />
+                              <uc:OcrTextInfo Region="940, 588, 36, 13" Text="Name" />
+                              <uc:OcrTextInfo Region="978, 588, 28, 16" Text="etc.)" />
+                              <uc:OcrTextInfo Region="416, 620, 49, 13" Text="Button" />
+                              <uc:OcrTextInfo Region="468, 620, 34, 14" Text="Click" />
+                              <uc:OcrTextInfo Region="440, 640, 12, 12" Text="1." />
+                              <uc:OcrTextInfo Region="464, 640, 22, 12" Text="We" />
+                              <uc:OcrTextInfo Region="489, 640, 41, 13" Text="should" />
+                              <uc:OcrTextInfo Region="534, 640, 37, 13" Text="check" />
+                              <uc:OcrTextInfo Region="573, 640, 10, 13" Text="if" />
+                              <uc:OcrTextInfo Region="585, 640, 21, 12" Text="the" />
+                              <uc:OcrTextInfo Region="609, 641, 45, 12" Text="correct" />
+                              <uc:OcrTextInfo Region="656, 640, 42, 13" Text="button" />
+                              <uc:OcrTextInfo Region="701, 640, 12, 12" Text="is" />
+                              <uc:OcrTextInfo Region="714, 640, 46, 13" Text="clicked." />
+                              <uc:OcrTextInfo Region="764, 640, 26, 12" Text="This" />
+                              <uc:OcrTextInfo Region="792, 642, 22, 10" Text="can" />
+                              <uc:OcrTextInfo Region="817, 640, 16, 12" Text="be" />
+                              <uc:OcrTextInfo Region="836, 640, 32, 13" Text="done" />
+                              <uc:OcrTextInfo Region="872, 640, 16, 16" Text="by" />
+                              <uc:OcrTextInfo Region="889, 640, 54, 16" Text="verifying" />
+                              <uc:OcrTextInfo Region="945, 640, 32, 13" Text="what" />
+                              <uc:OcrTextInfo Region="980, 640, 42, 13" Text="should" />
+                              <uc:OcrTextInfo Region="1024, 640, 48, 16" Text="happen" />
+                              <uc:OcrTextInfo Region="464, 660, 32, 12" Text="after" />
+                              <uc:OcrTextInfo Region="496, 660, 22, 12" Text="the" />
+                              <uc:OcrTextInfo Region="520, 660, 30, 12" Text="click." />
+                            </scg:List>
+                          </uc:CVCache.OcrTexts>
+                        </uc:CVCache>
+                      </scg:List>
+                    </uc:CvCacheContainer.Caches>
+                  </uc:CvCacheContainer>
+                </p:CVScope.DesignTimeCacheContainer>
+                <p:CVScope.OCREngine>
+                  <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                    <ActivityFunc.Argument>
+                      <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                    </ActivityFunc.Argument>
+                    <p1:UiPathScreenOCR ApiKey="{x:Null}" Endpoint="{x:Null}" Output="{x:Null}" PredictionId="{x:Null}" Text="{x:Null}" UseAccents="{x:Null}" UseLocalServer="{x:Null}" ComputeSkewAngle="False" ExtractWords="True" sap:VirtualizedContainerService.HintSize="400,24.8" sap2010:WorkflowViewState.IdRef="UiPathScreenOCR_1" Image="[Image]" Language="en" NoopExecution="False" Profile="Screen" Scale="1" Timeout="100000" UseSeparateOcrProcess="True" />
+                  </ActivityFunc>
+                </p:CVScope.OCREngine>
+                <p:CVScope.Target>
+                  <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="bd4c4a26-b471-4469-a063-b9ac30d37a28" InformativeScreenshot="08e6fbc68d510e683490515eb7b75e23" Selector="&lt;webctrl tag='BODY' /&gt;&lt;webctrl shadowhostid='' tag='IFRAME' /&gt;" WaitForReady="INTERACTIVE">
+                    <ui:Target.TimeoutMS>
+                      <InArgument x:TypeArguments="x:Int32" />
+                    </ui:Target.TimeoutMS>
+                  </ui:Target>
+                </p:CVScope.Target>
+                <p:CVScope.UseLocalServer>
+                  <InArgument x:TypeArguments="x:Boolean" />
+                </p:CVScope.UseLocalServer>
+              </p:CVScope>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="RRR6UxX3VU6ld7MkKnj8Kw" IconBase64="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" InformativeScreenshot="724333aeafd80d0a865694bbf888597d.jpg" Reference="_Pc5qkAkkUmGF1h2QcfCQw/VgrBH9jR2k2YbY0fgQJ0LA" Selector="&lt;html app='chrome.exe' title='RPAChecksAndBalance.pdf' /&gt;" Url="file:///C:/Users/sivap/OneDrive/Documents/UiPath/Day%206/Data/RPAChecksAndBalance.pdf" Version="V3">
+            <uix:TargetApp.Arguments>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.Arguments>
+            <uix:TargetApp.WorkingDirectory>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.WorkingDirectory>
+          </uix:TargetApp>
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+    </Sequence>
+  </Sequence>
+</Activity>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mHDpqoLl00KIA8rwkrUbuQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="328, 294, 251, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;ctrl automationid='createExpenseReportButton' role='push button' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Create Expense Report' /&gt;" Guid="6a5c2b15-7a78-4e12-8654-45ffb7785f62" ScopeSelectorArgument="&lt;wnd app='expense application.exe' cls='HwndWrapper*' title='ExpenseIt Standalone' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="379, 299, 149, 20" ElementType="Text" FuzzySelectorArgument="&lt;ctrl automationid='createExpenseReportButton' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;&lt;ctrl name='Create Expense _Report' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Create Expense _Report' /&gt;" Guid="57132042-0f0a-4d7d-9992-ab54c5406e27" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="5" Y="-1" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="dd826036da034b4083a5bcd3e98a82a3.jpg" xmlns="">0GJcjTbUbFkenklklAxyLpA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "IFRAME",
+  "Type": "Element",
+  "Id": "PztSnWD2FUSO7pBTfhGKzg",
+  "Reference": "_Pc5qkAkkUmGF1h2QcfCQw/PztSnWD2FUSO7pBTfhGKzg",
+  "ParentRef": "_Pc5qkAkkUmGF1h2QcfCQw/VgrBH9jR2k2YbY0fgQJ0LA",
+  "Created": "2026-07-05T15:02:05.0557684Z",
+  "Updated": "2026-07-05T15:02:05.0557684Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

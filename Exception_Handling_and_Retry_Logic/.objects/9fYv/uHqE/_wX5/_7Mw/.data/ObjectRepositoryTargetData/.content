@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="dE-aqR47MkC7xIH-ZdniRg" Reference="qvBM7NKIN0ScRDW5TgkNGg/_7MwRZ5i8E2E17Hdl6Bc7w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="screener.in/company/BAJAJ-AUTO/consolidated" DesignTimeRectangle="771, 523, 65, 29" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;ul&amp;gt;li&amp;gt;span' idx='4' parentid='top-ratios' tag='SPAN' /&gt;" Guid="b657c2f8-0f37-452c-a187-35b8dcf73b73" ScopeSelectorArgument="&lt;html app='chrome.exe' title='* Screener' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="848ddd2ca0864fa367486936e91befed.jpg" xmlns="">0-aDOvL8xtU-hfGlX1Z4TQQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

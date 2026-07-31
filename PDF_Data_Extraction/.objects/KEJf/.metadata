@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome RPAChecksAndBalance.pdf",
+  "Type": "App",
+  "Id": "KEJfHXjuHkKh-eMFvM6bjw",
+  "Reference": "_Pc5qkAkkUmGF1h2QcfCQw/KEJfHXjuHkKh-eMFvM6bjw",
+  "Created": "2026-07-05T14:40:19.1702845Z",
+  "Updated": "2026-07-05T14:40:19.1702845Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

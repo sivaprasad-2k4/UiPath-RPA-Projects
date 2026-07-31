@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Stock Screener and fundamental analysi",
+  "Type": "Screen",
+  "Id": "_wX5-bKo70GDg1TSrvwu8A",
+  "Reference": "qvBM7NKIN0ScRDW5TgkNGg/_wX5-bKo70GDg1TSrvwu8A",
+  "ParentRef": "qvBM7NKIN0ScRDW5TgkNGg/uHqEmuABFEGKD_eH0RA1NQ",
+  "Created": "2026-07-03T16:04:19.6859369Z",
+  "Updated": "2026-07-03T16:04:19.6859369Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jan_BooJjECwCOt153WdNg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="328, 148, 251, 29" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;ctrl automationid='costCenterTextBox' role='combo box' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="09466cc3-008f-4fe9-9bd7-cfe0f8de5488" ScopeSelectorArgument="&lt;wnd app='expense application.exe' cls='HwndWrapper*' title='ExpenseIt Standalone' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="224, 152, 98, 19" ElementType="Text" FuzzySelectorArgument="&lt;ctrl name='Cost Center:' role='text' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='_Cost Center:' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='_Cost Center:' /&gt;" Guid="5d01bdea-b1a2-4831-bd9c-58671c17e7cb" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bbeb37ca0a3e0c54d3e73350d35197ca.jpg" xmlns="">0AT8gKlq0QEqf1JhkpihHgw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

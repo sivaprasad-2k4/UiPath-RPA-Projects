@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CSG",
+  "Type": "Element",
+  "TaxonomyType": "RadioButton",
+  "Id": "jsmoG1hBYEmCHl-hmrjfIQ",
+  "Reference": "xrsvdSFFu0eUfMlffyBS8w/jsmoG1hBYEmCHl-hmrjfIQ",
+  "ParentRef": "xrsvdSFFu0eUfMlffyBS8w/nH22DhjNbU-7GTGT8v8Q5Q",
+  "Created": "2026-07-10T04:31:41.0615296Z",
+  "Updated": "2026-07-10T04:31:41.0615296Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

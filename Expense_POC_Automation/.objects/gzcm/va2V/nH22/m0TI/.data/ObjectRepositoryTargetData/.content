@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QedsnO5UvUODO_HQhjSbRQ" Reference="xrsvdSFFu0eUfMlffyBS8w/m0TIcbdDIEqZw_op7H1Q0A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="28, 373, 175, 28" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="[&quot;&lt;ctrl idx= '&quot;+counter.ToString+&quot;' role='editable text' /&gt;&quot;]" Guid="df2db2df-01d3-4291-a0d7-73b143cdcb57" ScopeSelectorArgument="&lt;wnd app='expense application.exe' cls='HwndWrapper*' title='Create Expense Report' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6ba769d867308a04176bd97d2e720e6e.jpg" xmlns="">0S-sn9Z7OTE6DP1b7a8fmDQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

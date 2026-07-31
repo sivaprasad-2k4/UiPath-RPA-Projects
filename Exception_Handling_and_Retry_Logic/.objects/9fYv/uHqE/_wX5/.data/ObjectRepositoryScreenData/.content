@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="pqTYat0PZ0WSmIEGzBApXg" Reference="qvBM7NKIN0ScRDW5TgkNGg/_wX5-bKo70GDg1TSrvwu8A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="f5s1H5UB0U61PFJtFKPI6A" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAABUQAAAVEBKaLAYAAAAk9JREFUWEftl99uEkEYxY/7jwU0aRMvKLC1CvRChWqRapBUqjdatYgX1j9NvbAXUiKxjbHRmCatbUyAXvg2voIv4OtgzjhjNsMa07B7txe/7DDf2e+c3QzZGTzq7CBsAJwBYAI41/yYvHVn111Zfu/eJRw3eqkqa0Kj3xwGAAwarA3SG3u/pkdBlJ+6yyKEfvOkyKe3AeRXPrifdGPF/D37NTVjDSZFBnAAFBrb7pFurLhYt99RM9ZgUnwBSrc77rFurJir2z1qxhpMSuQBpMH/CD+AbMzVzQVGgyBYoyYRRQA2Tk/N4MLqQap1fz/Z9sM51qgB4IYawPfXyi5tuls7P6dGQbAGICdDhB5A/LXKbWdPN1awBqAI4GxUAUpXW85n3VjBmmh62gABqziIaAKcdmVHESCdnMbs2kmi8/gk2fPT+p7qXmok5v0rO4oA2ULTXN/6kR4FUe8mdv0rO4oABe+G0dWNFdVN59C/sqMIUMpXjZ5urFjccI79TeMAcYA4QBwgDhBFgEK2Ymzrxopr686Rr2nxysN/74hY8303ijffuAe6scKr2m/FwUQcj4DVTNnYz1SMfqZiDDIVY8jrzILxzTTxXAr5NZyDibZXtb7mF61+7ro1JBxzjjWhAVJ/tTXrcHbJ6ns1a+jVrAHHuQXrCz2ltzilXgbwABBmLwG8ktdnAJr8ZMv9wHkANQBPALyQOsIx51ijhhuZIC170oNe9KT3n2O0TMMn5etW8DfN+fTUcVfExtx+81UrHcecY40atYMK0rInvcTx/Dd+x+Q1lctIggAAAABJRU5ErkJggg==" Reference="qvBM7NKIN0ScRDW5TgkNGg/_wX5-bKo70GDg1TSrvwu8A" Selector="&lt;html app='chrome.exe' title='Stock Screener and fundamental analysis tool for Indian stocks - Screener' /&gt;" Url="https://www.screener.in/" Version="V3">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="ab6c5a810dabb543826f28c46080c084.jpg" xmlns="">048QJxLcJjEu8E3_-V88elA</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

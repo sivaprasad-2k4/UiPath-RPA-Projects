@@ -1,0 +1,14 @@
+﻿{
+  "Name": "_Cost Center",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "QrJfYb4EKESow6mdsYdV3Q",
+  "Reference": "xrsvdSFFu0eUfMlffyBS8w/QrJfYb4EKESow6mdsYdV3Q",
+  "ParentRef": "xrsvdSFFu0eUfMlffyBS8w/nH22DhjNbU-7GTGT8v8Q5Q",
+  "Created": "2026-07-10T04:19:57.4121041Z",
+  "Updated": "2026-07-10T04:19:57.4121041Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
